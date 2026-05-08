@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Chat</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: #040d1e;
+            color: #fff;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .info {
+            text-align: center;
+            max-width: 400px;
+            padding: 2rem;
+        }
+        h1 {
+            font-size: 1.4rem;
+            letter-spacing: .05em;
+        }
+        h1 em { font-style: normal; color: #00d4ff; }
+        p {
+            color: rgba(255,255,255,.5);
+            font-size: .8rem;
+            line-height: 1.7;
+        }
+        .arrow {
+            margin-top: 2rem;
+            font-size: 1.5rem;
+            color: #00d4ff;
+            animation: bounce 1.5s infinite;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(8px); }
+        }
+    </style>
+</head>
+<body>
+    <div class="info">
+        <h1>Random <em>Chat</em></h1>
+        <p>Click the chat bubble in the bottom-right corner to start a conversation with a random stranger. Choose a nickname, get paired, and chat in real time.</p>
+        <p>Features: emoji picker, GIF search, chat history, and reconnection support.</p>
+        <div class="arrow">↘</div>
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/chat.js"></script>
+</body>
+</html>
